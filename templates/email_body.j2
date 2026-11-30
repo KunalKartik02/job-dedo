@@ -1,0 +1,18 @@
+Hi {{ first_name }},
+
+I hope you're well. I'm {{ me.name }}, {{ me.headline }}, and I'm reaching out because I'd love to be considered for {{ role }} roles at {{ company }}.
+{% if me.highlights %}
+
+Some things I've done recently:
+{% for h in me.highlights %}
+- {{ h }}
+{% endfor %}
+{% endif %}
+
+My CV is attached. If you're not the right person for this, I'd really appreciate a pointer to whoever is.
+
+Best regards,
+{{ me.name }}
+{% if me.phone %}{{ me.phone }}
+{% endif %}
+{{ me.linkedin }}

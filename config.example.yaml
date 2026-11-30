@@ -1,0 +1,31 @@
+me:
+  name: "Your Name"
+  email: "you@example.com"
+  phone: ""
+  linkedin: "https://www.linkedin.com/in/your-handle"
+  cv_path: "cv.pdf"                 # attached to emails + LinkedIn DMs (1st-degree)
+  cv_url: ""                        # public link (Drive/GitHub) used in connection notes (no attachments allowed there)
+  headline: "Software Engineer with 3 years in backend & distributed systems"
+  highlights:
+    - "Built X that cut latency by 40%"
+    - "Shipped Y used by 1M users"
+
+search:
+  default_role: "Software Engineer"
+  max_recruiters: 10
+  keywords: ["recruiter", "talent acquisition", "technical sourcer", "hiring"]
+  location: ""                      # e.g. "India" or "Bangalore" to narrow results
+
+email:
+  # Patterns tried in order; first is used when sending. {f}=first initial, {l}=last initial
+  patterns: ["{first}.{last}", "{first}", "{f}{last}", "{first}{last}", "{first}_{last}"]
+  send_to: "best"                   # "best" = first pattern only, "all" = every pattern (more bounces)
+  domains: {}                       # overrides, e.g. {"Stripe": "stripe.com"}
+
+limits:
+  linkedin_per_day: 15              # keep low – LinkedIn restricts accounts that spam invites
+  emails_per_day: 30
+  delay_seconds: [40, 90]           # random pause between actions
+
+linkedin:
+  headless: true

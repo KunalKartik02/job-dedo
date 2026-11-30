@@ -1,0 +1,10 @@
+.env
+config.yaml
+data/
+!data/.gitkeep
+out/
+*.pdf
+__pycache__/
+.pytest_cache/
+*.egg-info/
+.browser-profile/

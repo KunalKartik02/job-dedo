@@ -1,0 +1,15 @@
+Hi {{ first_name }},
+
+Thanks for connecting! I'm {{ me.name }}, {{ me.headline }}. I'm very interested in {{ role }} opportunities at {{ company }}.
+{% if me.highlights %}
+
+A couple of highlights:
+{% for h in me.highlights %}
+• {{ h }}
+{% endfor %}
+{% endif %}
+
+I've attached my CV – would you be open to a quick chat or pointing me to the right opening?
+
+Thanks,
+{{ me.name }}

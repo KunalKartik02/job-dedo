@@ -1,0 +1,9 @@
+# All open source
+typer>=0.12        # CLI (MIT)
+rich>=13           # pretty tables (MIT)
+PyYAML>=6          # config (MIT)
+Jinja2>=3.1        # message templates (BSD)
+ddgs>=9            # DuckDuckGo/metasearch, no API key (MIT)
+dnspython>=2.6     # MX checks for email domains (ISC)
+playwright>=1.45   # LinkedIn browser automation (Apache-2.0)
+python-dotenv>=1.0 # secrets in .env (BSD)
